@@ -14,6 +14,8 @@ where a fact came from.
 
 | Resource | Link |
 |---|---|
+| Website | [cognigraphdb.com](https://cognigraphdb.com/) |
+| Run it | [Docker Hub: cognigraph/cognigraph](https://hub.docker.com/r/cognigraph/cognigraph) |
 | Source and setup | [cognigraphdb/cognigraph](https://github.com/cognigraphdb/cognigraph) |
 | Documentation | [Engineering guides](https://github.com/cognigraphdb/cognigraph/blob/main/docs/README.md) |
 | Query language | [CGQL reference](https://github.com/cognigraphdb/cognigraph/blob/main/docs/reference/cgql.md) |
