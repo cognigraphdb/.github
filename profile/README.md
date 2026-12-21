@@ -34,6 +34,13 @@ deterministic validation, signed approval and promotion workflows, and
 multi-tenancy. See [licensing and edition boundaries](https://github.com/cognigraphdb/cognigraph/blob/main/LICENSING.md)
 for commercial terms and the component split.
 
+## Myelin Coldchain
+
+[PLU Finder](https://plufinder.com/) is a major contributor to Myelin Coldchain,
+a research AI model that checks whether source text supports claims about
+fresh produce handling. For example, it can distinguish a temperature used
+to ripen fruit from one recommended for storage.
+
 Built by **Gedank Rayze, LDA**, Portugal.
 Follow [CogniGraph on LinkedIn](https://www.linkedin.com/showcase/cognigraph/)
 for development updates.
