@@ -41,6 +41,6 @@ a research AI model that checks whether source text supports claims about
 fresh produce handling. For example, it can distinguish a temperature used
 to ripen fruit from one recommended for storage.
 
-Built by **Gedank Rayze, LDA**, Portugal.
+Built by **[Gedank Rayze, LDA](https://gedankrayze.com/)**, Portugal.
 Follow [CogniGraph on LinkedIn](https://www.linkedin.com/showcase/cognigraph/)
 for development updates.
